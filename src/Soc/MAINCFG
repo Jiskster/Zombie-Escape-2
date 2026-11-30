@@ -278,6 +278,17 @@ Weather = 1
 NoZone = True
 SelectHeading = Plague Maps
 
+Level 52
+Levelname = Eggrelict
+Subtitle = Deep Space Anomaly #0198
+Act = 0
+SkyNum = 9
+Music = BASSTN
+TypeOfLevel = Plague
+NextLevel = 52
+NoZone = True
+SelectHeading = Plague Maps
+
 Level 55
 Levelname = Summer Forest
 Act = 0
