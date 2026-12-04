@@ -241,7 +241,7 @@ function ZE2.applyPlayerConfig(player)
 		player.actionspd = config.actionspd
 	end
 
-	local default_accelstart = 128
+	local default_accelstart = 96
 	player.accelstart = config.accelstart or default_accelstart
 	local default_acceleration = 17
 	player.acceleration = config.acceleration or default_acceleration
