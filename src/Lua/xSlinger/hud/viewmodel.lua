@@ -4,6 +4,10 @@ local swingx, swingy = 0, 0
 local maxviewanim = 0
 
 addHook("HUD", function(v, player)
+	if not player["xSlinger[]"] then
+		return
+	end
+
 	local xS = player.xSlinger
 	local hand = xS:hand()
 	
