@@ -347,3 +347,14 @@ SkyNum = 1
 SelectHeading = Plague Maps
 NoZone = True
 NextLevel = 61
+
+Level 67
+Levelname = Eggrelict
+Subtitle = Deep Space Anomaly #0198
+Act = 0
+SkyNum = 9
+Music = BASSTN
+TypeOfLevel = Plague
+NextLevel = 67
+NoZone = True
+SelectHeading = Plague Maps
