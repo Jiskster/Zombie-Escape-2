@@ -108,8 +108,6 @@ dofolder("Objects");
 
 folder = "Database Z"; dofolder("Timers");
 
-folder = "Grancolia"; dofolder("Timers");
-
 folder = "Doomed Corp";
 
 dofolder("Sounds");
@@ -125,8 +123,6 @@ folder = "Lost Sewer";
 
 dofolder("Timers");
 dofolder("Enemies");
-
-folder = "Spooky Flower"; dofolder("Timers");
 
 folder = "Westopolis";
 
