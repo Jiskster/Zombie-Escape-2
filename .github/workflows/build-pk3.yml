@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Build PK3
         run: |
@@ -26,7 +26,7 @@ jobs:
           echo "ADDON_NAME=Zombie_Escape_2-Build-${SHORT_SHA}" >> "$GITHUB_ENV"
 
       - name: Upload PK3 as artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ env.ADDON_NAME }}
           path: bin/*.pk3
