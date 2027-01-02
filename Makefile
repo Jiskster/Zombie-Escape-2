@@ -3,7 +3,7 @@ GIT_COMMIT_SHORT := $(shell echo "$(GIT_COMMIT)" | head -c 7)
 
 DATE := $(shell date +%m-%d-%Y)
 
-BUILD_NAME := ze2_build-$(DATE)-$(GIT_COMMIT_SHORT).pk3
+BUILD_NAME := ze2_build-$(DATE).pk3
 BUILD_PATH := $(abspath bin/$(BUILD_NAME))
 
 .PHONY: build nohash

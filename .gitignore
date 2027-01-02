@@ -1,5 +1,6 @@
 /bin
 .build/
+build/
 *.dbs
 *.backup1
 *.backup2
