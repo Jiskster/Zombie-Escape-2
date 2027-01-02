@@ -18,8 +18,7 @@ jobs:
       - name: Build PK3
         run: |
           mkdir -p bin
-
-          ./build.sh # Bash script to build the PK3
+          chmod +x build.sh && ./build.sh # Bash script to build the PK3
 
           # Zip name for the github workflow. GH Workflows packs the pk3 inside a zip file so, we can't push PK3s directly.
           echo "ADDON_NAME=Zombie_Escape_2-Build-${DATE_TAG}-${SHORT_SHA}" >> "$GITHUB_ENV"
