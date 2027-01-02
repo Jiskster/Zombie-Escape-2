@@ -21,7 +21,7 @@ jobs:
           DIR=src
           ADDON_PREFIXES="L"
           ADDON_NAME="ZE2"
-          DATE_TAG="$(date -u +'%m-%d-%Y')"
+          DATE_TAG="$(date -u +'%b-%d-%Y')"
           SHORT_SHA="${GITHUB_SHA::7}" # Commit
           PK3_PATH="$(pwd)/build/${ADDON_PREFIXES}_${ADDON_NAME}-${DATE_TAG}-${SHORT_SHA}.pk3"
 
