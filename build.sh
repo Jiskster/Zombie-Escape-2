@@ -1,7 +1,7 @@
 DIR=src # Addon directory
 ADDON_NAME="ze2_build" # Name
 DATE_TAG="$(date -u +'%b-%d-%Y')" # Date example: Jan-02-2027
-SHORT_SHA="${GITHUB_SHA::7}" # Commit
+SHORT_SHA="$(git rev-parse --short=7 HEAD)" # Commit
 PK3_PATH="$(pwd)/bin/${ADDON_NAME}-${DATE_TAG}-${SHORT_SHA}.pk3" # Output PK3
 
 (
