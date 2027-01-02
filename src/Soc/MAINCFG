@@ -153,30 +153,6 @@ SelectHeading = Escape Maps
 Lua.ze2_timelimit = 5
 Lua.ze2_laddertag = 200
 
-Level 16
-Levelname = Spooky Flower
-Subtitle = Very scary.
-Act = 0
-Music = SFZZE2
-TypeOfLevel = Escape
-NextLevel = J5
-SkyNum = 20
-NoZone = True
-SelectHeading = Escape Maps
-Lua.ze2_timelimit = 5
-
-Level 17
-Levelname = Grancolia
-Act = 0
-Music = FDEMO1
-Subtitle = Oddly Nostalgic
-TypeOfLevel = Escape
-SkyNum = 2
-SelectHeading = Escape Maps
-NoZone = True
-NextLevel = J1
-Lua.ze2_timelimit = 6
-
 Level 18
 Levelname = Database Z
 Subtitle = Testing Escape
