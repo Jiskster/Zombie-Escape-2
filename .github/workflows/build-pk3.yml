@@ -17,26 +17,11 @@ jobs:
 
       - name: Build PK3
         run: |
-          mkdir -p build
-          DIR=src
-          ADDON_PREFIXES="L"
-          ADDON_NAME="ZE2"
-          DATE_TAG="$(date -u +'%b-%d-%Y')"
-          SHORT_SHA="${GITHUB_SHA::7}" # Commit
-          PK3_PATH="$(pwd)/build/${ADDON_PREFIXES}_${ADDON_NAME}-${DATE_TAG}-${SHORT_SHA}.pk3"
-
-          (
-              cd "$DIR" # Go to the main addon directory
-              git ls-files --cached --others --exclude-standard | # Ignore the files from .gitignore
-              LC_ALL=C sort -u | # Sort the files correctly
-              zip -9 -@ "$PK3_PATH" # Build with max compression.
-          )
-
-          # Zip name for the github workflow. GH Workflows packs the pk3 inside a zip file so, we can't push PK3s directly.
-          echo "ADDON_NAME=${ADDON_NAME}-${DATE_TAG}-${SHORT_SHA}" >> "$GITHUB_ENV"
+          echo "COMMIT_HASH=${GITHUB_SHA::7}" >> $GITHUB_ENV
+          make build
 
       - name: Upload PK3 as artifact
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ env.ADDON_NAME }}
-          path: build/*.pk3
+          name: Zombie_Escape_2-build-${{ env.COMMIT_HASH }}
+          path: bin/*.pk3
